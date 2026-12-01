@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=AI%2FML+Developer+%F0%9F%A4%96;Full+Stack+Developer+%F0%9F%92%BB;Backend+Developer+%E2%9A%99%EF%B8%8F;Building+Ideas+Into+Reality+%F0%9F%9A%80" alt="Typing SVG" />
 
-**AI/ML Developer | Full Stack Developer | Problem Solver**
+**AI/ML Developer | Full Stack Developer | Backend Developer**
 
 Building intelligent applications and scalable web experiences.
 
